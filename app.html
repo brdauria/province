@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f7f3">
+  <meta name="description" content="Impara a trovare i capoluoghi italiani sulla mappa: regioni e province, tre tentativi, un tempo e un punteggio.">
+  <title>Geoquiz Italia — Dove si trova?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Geoquiz Italia, pagina iniziale"><span class="brand-icon" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span>geo<span class="brand-em">quiz.</span></span></a>
+      <span class="header-strap">GEOGRAFIA ITALIANA</span>
+      <button id="historyButton" class="header-history" type="button" aria-label="Apri i risultati salvati"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4v5h5M4.5 9a8 8 0 1 1-.1 6M12 7v5l3 2"/></svg>Risultati</button>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="mainTitle">
+        <div><p class="eyebrow"><span class="eyebrow-mark"></span> ESPLORA L'ITALIA</p><h1 id="mainTitle">Dove si trova<span class="head-stop">?</span></h1><p class="subheading">Un nome alla volta. Tutta l'Italia da scoprire.</p></div>
+        <div class="intro-aside">20 <span>regioni</span><span class="aside-sep"></span> 110 <span>province</span></div>
+      </section>
+
+      <div class="game-layout">
+        <section class="map-card" aria-label="Mappa del gioco">
+          <div class="map-heading"><div><span class="section-index">01 / LA MAPPA</span><span id="mapInstruction" class="map-subhead">Esplora i confini dell'Italia</span></div><div class="map-counter" id="mapCounter">ITALIA · 2026</div></div>
+          <div id="mapWrap" class="map-viewport">
+            <div class="map-watermark" aria-hidden="true">N</div>
+            <svg id="italyMap" viewBox="0 0 720 700" role="img" aria-label="Mappa interattiva dell'Italia, con i confini delle province" xmlns="http://www.w3.org/2000/svg"><g id="mapWorld"><g id="provinceLayer"></g><g id="regionLines"></g><g id="cityLayer"></g></g></svg>
+            <div class="map-tools" aria-label="Ingrandimento mappa"><button type="button" id="zoomIn" title="Ingrandisci" aria-label="Ingrandisci mappa">+</button><button type="button" id="zoomOut" title="Riduci" aria-label="Riduci mappa">−</button><button type="button" id="zoomReset" title="Centra mappa" aria-label="Centra mappa"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg></button></div>
+            <div class="map-legend"><span class="legend-swatch"></span>Confini provinciali <span class="legend-divider">·</span> <span id="mapHint">Ingrandisci per scegliere con precisione</span></div>
+          </div>
+          <div class="map-footer"><span><span class="touch-icon">↗</span> Tocca una zona sulla mappa</span><span>Trascina per spostarti</span></div>
+        </section>
+
+        <aside class="game-card">
+          <section id="setupPanel" class="game-panel" aria-labelledby="setupTitle">
+            <div class="panel-kicker">02 / LA TUA PARTITA</div>
+            <div class="setup-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M9 17 25 10l15 8 15-7v37l-15 7-15-8-16 7z"/><path d="M25 10v37M40 18v37"/><circle cx="35" cy="31" r="5"/></svg></div>
+            <h2 id="setupTitle">Pronto a giocare?</h2>
+            <p class="panel-description">Leggi il capoluogo e trova il posto giusto sulla mappa.</p>
+            <form id="setupForm" autocomplete="off">
+              <label class="field-label" for="studentName">Come ti chiami?</label>
+              <input id="studentName" name="studentName" type="text" maxlength="60" required placeholder="Il tuo nome" autocomplete="name">
+              <label class="field-label space-top">Scegli la sfida</label>
+              <div class="mode-choices" role="radiogroup" aria-label="Difficoltà"><label class="mode-choice"><input type="radio" name="mode" value="regione" checked><span><strong>Regioni</strong><small>Trova la regione</small></span><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg></label><label class="mode-choice"><input type="radio" name="mode" value="provincia"><span><strong>Province</strong><small>La sfida più difficile</small></span><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg></label></div>
+              <div class="settings-grid"><div><label class="field-label" for="questionCount">Quante domande?</label><select id="questionCount" name="questionCount"></select></div><div><label class="field-label" for="durationMinutes">Quanto tempo?</label><select id="durationMinutes" name="durationMinutes"></select></div></div>
+              <button class="primary-button" id="startButton" type="submit">Comincia la sfida <span aria-hidden="true">↗</span></button>
+              <p class="rule-note">3 tentativi per ogni città. Ogni risposta conta.</p>
+            </form>
+          </section>
+
+          <section id="playPanel" class="game-panel" hidden aria-label="Domanda in corso">
+            <div class="play-top"><span class="panel-kicker">02 / LA SFIDA</span><button id="soundButton" class="icon-button" type="button" aria-label="Disattiva suoni" title="Attiva/disattiva suoni"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM15 9a5 5 0 0 1 0 6M18 6a9 9 0 0 1 0 12"/></svg></button></div>
+            <div class="progress-text"><span id="questionIndex">DOMANDA 1 DI 15</span><span id="questionPercentage">0%</span></div>
+            <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+            <p id="challengeText" class="question-prompt">In quale regione si trova...</p>
+            <div class="question-name" id="questionName">VERONA</div>
+            <div id="attemptBlock" class="attempt-block"><span>TENTATIVI RIMASTI</span><span id="attemptPips" class="attempt-pips" aria-label="Tre tentativi"></span></div>
+            <div id="feedback" class="feedback" role="status" aria-live="polite"><span class="feedback-icon">↗</span><span id="feedbackText">Scegli una zona sulla mappa.</span></div>
+            <div class="score-title">LA TUA PARTITA</div>
+            <div class="stats-grid"><div class="stat"><span class="stat-label">GIUSTE</span><strong id="correctStat">0</strong></div><div class="stat"><span class="stat-label">ERRORI</span><strong id="errorStat">0</strong></div><div class="stat"><span class="stat-label">PUNTI</span><strong id="scoreStat">0</strong></div></div>
+            <div id="timerCard" class="timer-card"><div class="timer-row"><span>TEMPO RIMASTO</span><strong id="timerText">05:00</strong></div><div class="timer-track"><div id="timerFill"></div></div></div>
+            <button id="finishNow" class="text-button" type="button">Termina partita</button>
+          </section>
+
+          <section id="resultPanel" class="game-panel" hidden aria-label="Risultato partita">
+            <div class="panel-kicker">02 / RISULTATO</div>
+            <div class="result-check" aria-hidden="true">✓</div>
+            <h2>Partita conclusa!</h2>
+            <p class="panel-description" id="resultReason">Ecco com'è andata.</p>
+            <div id="finalScore" class="final-score">0<span> PUNTI</span></div>
+            <div class="result-stat-row"><div><strong id="resultCorrect">0</strong><span>Giuste</span></div><div><strong id="resultErrors">0</strong><span>Errori</span></div><div><strong id="resultPlayed">0</strong><span>Domande</span></div></div>
+            <div class="result-recap"><div><span>Studente</span><strong id="resultName"></strong></div><div><span>Data e ora</span><strong id="resultDate"></strong></div><div><span>Livello</span><strong id="resultMode"></strong></div><div><span>Tempo</span><strong id="resultTime"></strong></div></div>
+            <button type="button" id="newGame" class="primary-button">Gioca ancora <span aria-hidden="true">↗</span></button>
+            <button type="button" id="downloadResults" class="secondary-button">Scarica il risultato (.csv)</button>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer"><span>GEOQUIZ <span class="footer-dot">●</span> ITALIA</span><span>Conosci un posto, scopri dove si trova.</span></footer>
+  </div>
+  <dialog id="historyDialog" class="history-dialog"><div class="dialog-head"><div><span class="panel-kicker">LE TUE PARTITE</span><h2>Risultati salvati</h2></div><button id="closeHistory" class="close-button" type="button" aria-label="Chiudi">×</button></div><p class="history-info">I risultati sono salvati solo su questo dispositivo.</p><div id="historyContent"></div><div class="dialog-actions"><button id="exportHistory" class="secondary-button" type="button">Scarica tutti (.csv)</button><button id="clearHistory" class="text-button" type="button">Cancella risultati</button></div></dialog>
+  <!-- BUILD_DATA -->
+  <!-- BUILD_CONFIG -->
+  <script src="app.js" defer></script>
+</body>
+</html>

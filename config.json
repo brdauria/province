@@ -1,0 +1,15 @@
+{
+  "defaultQuestions": 15,
+  "questionOptions": [5, 10, 15, 20, 30, 50, 110],
+  "defaultDurationMinutes": 5,
+  "durationOptionsMinutes": [2, 3, 5, 10, 15, 20, 30],
+  "maxAttempts": 3,
+  "pointsByAttempt": [100, 70, 40],
+  "answerTransitionMs": 1750,
+  "wrongFlashMs": 520,
+  "soundEnabledByDefault": true,
+  "soundVolume": 0.13,
+  "maxZoom": 6,
+  "zoomFactor": 1.4,
+  "resultsStorageKey": "quiz-italia-risultati-v1"
+}

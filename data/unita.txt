@@ -1,0 +1,110 @@
+001|Torino|Piemonte|0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15_26|Torino~7.6825~45.0678
+002|Vercelli|Piemonte|27,28,29,30,31,32,-6,33,-4,34,35|Vercelli~8.3463~45.5554
+003|Novara|Piemonte|36,37,38,39,40,41,-31,42|Novara~8.5460~45.5842
+004|Cuneo|Piemonte|43,-11,44,-9,45,46,47,48;-27|Cuneo~7.5581~44.4581
+005|Asti|Piemonte|-8,49,50,-46|Asti~8.2027~44.8260
+006|Alessandria|Piemonte|-50,-7,-33,53,54,55,56|Alessandria~8.7450~44.8350
+007|Valle d'Aosta/Vallée d'Aoste|Valle d'Aosta/Vallée d'Aoste|61,-28,-36,62,-15,63,-13,64|Aosta~7.3197~45.7371
+008|Imperia|Liguria|65,-48,66,67|Imperia~7.8667~43.9584
+009|Savona|Liguria|68,-67,-47,-51,-57,69,70|Savona~8.2526~44.2334
+010|Genova|Liguria|-70,-56,71,72,73,74|Genova~8.9339~44.4073
+011|La Spezia|Liguria|75,-74,76,77,78;79|La Spezia~9.6912~44.2384
+012|Varese|Lombardia|-38,80,81,82,83,84|Varese~8.7542~45.8397
+013|Como|Lombardia|-83,85,86,87,88;89|Como~9.1494~45.9395
+014|Sondrio|Lombardia|90,91,-87,92,93,94,95,96|Sondrio~10.2584~46.3234
+015|Milano|Lombardia|-41,97,-39,-85,98,99,100,101,102;103,104,105|Milano~9.1905~45.4668
+016|Bergamo|Lombardia|106,-100,107,108,-91,-97,109,110|Bergamo~9.7542~45.7567
+017|Brescia|Lombardia|111,112,-110,-96,113,114,115|Brescia~10.4259~45.7796
+018|Pavia|Lombardia|-42,-103,116,-105,117,118,-54,-32|Pavia~9.1378~45.0369
+019|Cremona|Lombardia|-107,-111,-113,121,122,123,124,125,126,-101|Cremona~10.0370~45.2209
+020|Mantova|Lombardia|-122,-112,-116,127,128,129,130,131,132|Mantova~10.6706~45.1694
+021|Bolzano/Bozen|Trentino-Alto Adige/Südtirol|133,-94,134,135,136|Bolzano~11.2296~46.6559
+022|Trento|Trentino-Alto Adige/Südtirol|137,138,-114,-95,-134,-137,139,140|Trento~11.1258~46.0664
+023|Verona|Veneto|141,142,143,-128,-115,-139,144|Verona~10.9924~45.4385
+024|Vicenza|Veneto|145,-142,-145,-138,-141,146,147,148|Vicenza~11.4064~45.6349
+025|Belluno|Veneto|-140,-136,149,150,151,152,-147|Belluno~12.0789~46.2805
+026|Treviso|Veneto|-148,-153,153,154,155|Treviso~12.2063~45.8067
+027|Venezia|Veneto|-155,156,157,158,159,160|Venezia~12.3346~45.4372
+028|Padova|Veneto|-161,161,-143,-146,-149,-156|Padova~11.8734~45.4077
+029|Rovigo|Veneto|-160,162,163,-129,-144,-162|Rovigo~12.2742~44.9772
+030|Udine|Friuli-Venezia Giulia|164,165,-158,166,-151,167,168|Udine~13.2358~46.0635
+031|Gorizia|Friuli-Venezia Giulia|-169,169,170,171,-165|Gorizia~13.6252~45.9441
+032|Trieste|Friuli-Venezia Giulia|-171,172|Trieste~13.7931~45.6505
+033|Piacenza|Emilia-Romagna|173,-72,-55,-119,174,-124,175|Piacenza~9.6665~44.8476
+034|Parma|Emilia-Romagna|-77,-73,-174,-176,-123,-133,176,177|Parma~10.3281~44.8014
+035|Reggio nell'Emilia|Emilia-Romagna|178,179,180,-177,-132,181|Reggio nell'Emilia~10.5948~44.6087
+036|Modena|Emilia-Romagna|-182,-131,182,183,184,185,-179|Modena~10.9360~44.5385
+037|Bologna|Emilia-Romagna|-184,188,189,190,191,192|Bologna~11.3430~44.4938
+038|Ferrara|Emilia-Romagna|-189,-183,-130,-164,193,194|Ferrara~11.8279~44.7668
+039|Ravenna|Emilia-Romagna|-195,195,196,197,-190|Ravenna~12.0590~44.3641
+040|Forlì-Cesena|Emilia-Romagna|198,199,-197,200,201,202|Forlì~12.0413~44.2227;Cesena~12.2422~44.1364
+041|Pesaro e Urbino|Marche|204,205,206,207,208,209,210,211_203;212|Pesaro~12.9131~43.9098;Urbino~12.6363~43.7263
+042|Ancona|Marche|213,214,215,-211,216_-213|Ancona~13.2188~43.4801
+043|Macerata|Marche|-215,217,218,219,220|Macerata~13.1509~43.1530
+044|Ascoli Piceno|Marche|221,222,223,-220,224,225,226|Ascoli Piceno~13.5396~42.8834
+045|Massa-Carrara|Toscana|-78,-178,-181,227,228|Massa~10.1396~44.0359;Carrara~10.1024~44.0792
+046|Lucca|Toscana|229,230,231,232,-228,-180,-186,233|Lucca~10.4544~44.0178
+047|Pistoia|Toscana|234,235,-230,-234,-185,-193,236|Pistoia~10.8687~43.9741
+048|Firenze|Toscana|-191,-198,-200,237,238,239,-231,-236,240|Firenze~11.2556~43.7699
+049|Livorno|Toscana|241,242,243,244;245;246;247;248;249|Livorno~10.3403~42.7902
+050|Pisa|Toscana|-232,-240,250,251,-242,-245,252|Pisa~10.4019~43.7159
+051|Arezzo|Toscana|253,254,-238,-199,-203,255,-206,256;257|Arezzo~11.7639~43.5172
+052|Siena|Toscana|258,-251,-239,-255,259,260,261,262,263,264|Siena~11.4672~43.1672
+053|Grosseto|Toscana|265,266,-243,-252,-259,-265,267;268;269|Grosseto~11.2878~42.7751
+054|Perugia|Umbria|270,271,-262,272,-260,-254,-257,-205,-212,-216,-221,-224,273;-204|Perugia~12.4030~43.1070
+055|Terni|Umbria|-272,274,275,276,277,278,279,-263;-261,-273|Terni~12.4398~42.6538
+056|Viterbo|Lazio|-264,-280,280,-278,281,282,283,-266,-268;-276,284|Viterbo~11.9451~42.4937
+057|Rieti|Lazio|-223,285,286,287,-282,-277,-285,-275,-271,-274|Rieti~12.8859~42.4147
+058|Roma|Lazio|-283,-288,289,290,291,292_293|Roma~12.4829~41.8933
+059|Latina|Lazio|-292,294,295,296;297;298;299;300|Latina~13.0126~41.4595
+060|Frosinone|Lazio|301,302,-295,-291,303,304|Frosinone~13.5763~41.6283
+061|Caserta|Campania|306,307,308,-296,-303,309,310,311|Caserta~14.1171~41.2035
+062|Benevento|Campania|312,313,-307,-312,314,315,316;317|Benevento~14.7059~41.2477
+063|Napoli|Campania|-308,-314,318,319,320;321;322;323|Napoli~14.2488~40.8359
+064|Avellino|Campania|-317,324,325,326,-319,-313_-318|Avellino~15.1406~40.9965
+065|Salerno|Campania|-327,327,328,-320|Salerno~15.3108~40.4194
+066|L'Aquila|Abruzzo|-304,-290,-287,333,334,335,336|L'Aquila~13.6103~42.1369
+067|Teramo|Abruzzo|337,338,-334,-286,-222,-227,339|Teramo~13.6996~42.6581
+068|Pescara|Abruzzo|-335,-339,340,341|Pescara~13.9576~42.3103
+069|Chieti|Abruzzo|343,-336,-342,344,345,346|Chieti~14.4159~42.1027
+070|Campobasso|Molise|-311,347,-346,348,349,-315|Campobasso~14.8262~41.7173
+071|Foggia|Puglia|-316,-350,350,351,352,-325;353|Foggia~15.4529~41.5028
+072|Bari|Puglia|354,355,356,357,358,359,360_362|Bari~16.8620~41.1258
+073|Taranto|Puglia|364,365,366,-356,367;369|Taranto~17.0806~40.5488
+074|Brindisi|Puglia|370,371,372,373,-368,-355,-361,374|Brindisi~17.6885~40.6362
+075|Lecce|Puglia|375,-365,-374,376,-372,377|Lecce~18.2261~40.1522
+076|Potenza|Basilicata|378,379,380,-328,-326,-353,381,-358,382_383|Potenza~15.8210~40.5183
+077|Matera|Basilicata|-379,-383,-357,-367,386,387;-363;-384|Matera~16.4736~40.4476
+078|Cosenza|Calabria|388,-380,-388,389,390,391,392|Cosenza~16.3331~39.5967
+079|Catanzaro|Calabria|393,394,-392,395,396,397,398|Catanzaro~16.4316~38.8300
+080|Reggio Calabria|Calabria|399,400,-398,401|Reggio di Calabria~15.6398~38.1035
+081|Trapani|Sicilia|402,403,404,405;406;407;408;411;412|Trapani~12.5160~38.0174
+082|Palermo|Sicilia|413,414,415,-403,-406,416,417,418_419;420;421|Palermo~13.3524~38.1112
+083|Messina|Sicilia|422,423,424,-418,425;426;427;428;429;430;431;432|Messina~15.5542~38.1938
+084|Agrigento|Sicilia|433,-404,-416,434,435_-421;436;437|Agrigento~13.5747~37.3123
+085|Caltanissetta|Sicilia|-435,-415,438,439,440,441_442;-420|Caltanissetta~14.0632~37.4899
+086|Enna|Sicilia|443,-439,-414,-419,-425,444;-443|Enna~14.2807~37.5668
+087|Catania|Sicilia|446,447,448,-440,-444,-445,-424,449|Catania~15.0874~37.5022
+088|Ragusa|Sicilia|-441,-449,450,451|Ragusa~14.7213~36.9220
+089|Siracusa|Sicilia|452,-451,-448,453|Siracusa~15.2907~37.0646
+093|Pordenone|Friuli-Venezia Giulia|-152,-167,-157,-154|Pordenone~12.6597~45.9562
+094|Isernia|Molise|-347,-348,-310,-302,-305,-337,-344|Isernia~14.2081~41.6495
+096|Biella|Piemonte|-35,-3,454,-1,-16,-63|Biella~8.0869~45.5670
+097|Lecco|Lombardia|-88,-92,-109,456|Lecco~9.4120~45.9005
+098|Lodi|Lombardia|-127,457,-125,-175,-118,-104,-106,-117,-102|Lodi~9.4917~45.2613
+099|Rimini|Emilia-Romagna|-202,458,-209,459,-207,-256_-258|Rimini~12.6308~43.9471
+100|Prato|Toscana|-192,-241,-235,-237|Prato~11.0941~43.9357
+101|Crotone|Calabria|-391,460,-396|Crotone~16.8783~39.1874
+102|Vibo Valentia|Calabria|-401,461,-394,-399|Vibo Valentia~16.0987~38.6267
+103|Verbano-Cusio-Ossola|Piemonte|462,-81,-37,-43,-30,463|Verbania~8.5265~45.9377
+108|Monza e della Brianza|Lombardia|-99,-84,-89,-457,-108|Monza~9.2735~45.5834
+109|Fermo|Marche|464,-225,-219,465|Fermo~13.6388~43.0922
+110|Barletta-Andria-Trani|Puglia|-359,-382,-352,466|Barletta~16.2869~41.3215;Andria~16.2954~41.2276;Trani~16.4163~41.2751
+112|Sassari|Sardegna|467,468,469,470,471;472;473|Sassari~8.9220~40.7778
+113|Gallura Nord-Est Sardegna|Sardegna|-469,474,475;476;477;478;479;480;481;482;483;484;485|Olbia~9.5027~40.9233;Tempio Pausania~9.1035~40.8974
+114|Nuoro|Sardegna|486,487,488,-470,-476,489,490|Nuoro~9.3423~40.1277
+115|Oristano|Sardegna|-489,491,492,493,-471;494|Oristano~8.6796~40.0266
+116|Ogliastra|Sardegna|495,-487,-491,496|Lanusei~9.5411~39.8786;Tortolì~9.6592~39.9266
+117|Medio Campidano|Sardegna|-493,497,498,499|Sanluri~8.8986~39.5626;Villacidro~8.7367~39.4570
+118|Cagliari|Sardegna|500,-498,-492,-488,-496,501,502;503,504;505|Cagliari~9.1129~39.2170
+119|Sulcis Iglesiente|Sardegna|506,-499,-501,-503,507,-505,508;509|Carbonia~8.5278~39.1653;Iglesias~8.5341~39.3125
